@@ -1,80 +1,23 @@
-``` py
-class Human:
-    def sprint_right(self):
-        if self.__stamina > 0:
-            self.__use_sprint_stamina()
-            self.move_right()
-            self.move_right()
-        else:
-            self.__raise_if_cannot_sprint()
+## `CH4-L7`
 
-    def sprint_left(self):
-        if self.__stamina > 0:
-            self.__use_sprint_stamina()
-            self.move_left()
-            self.move_left()
-        else:
-            self.__raise_if_cannot_sprint()
+Abstraction Practice
 
-    def sprint_up(self):
-        if self.__stamina > 0:
-            self.__use_sprint_stamina()
-            self.move_up()
-            self.move_up()
-        else:
-            self.__raise_if_cannot_sprint()
+Let's work on a prototype card game that will eventually be added to Age of Dragons.
+Assignment
 
-    def sprint_down(self):
-        if self.__stamina > 0:
-            self.__use_sprint_stamina()
-            self.move_down()
-            self.move_down()
-        else:
-            self.__raise_if_cannot_sprint()
+Finish the DeckOfCards class. The SUITS and RANKS of each card have been provided for you as class variables. You won't need to modify them, but you will need to use them.
 
-    def __raise_if_cannot_sprint(self):
-        raise Exception("not enough stamina to sprint")
+    Complete the constructor:
+        Initialize a private empty list called cards.
+        Fill that empty list by calling the create_deck method within the constructor.
+    Complete the create_deck(self) method:
+        Create a (Rank, Suit) tuple for all 52 cards in the deck and append them to the cards list.
 
-    def __use_sprint_stamina(self):
-        self.__stamina -= 1
+Order matters! The cards should be appended to the list in the following order: all ranks of hearts, then diamonds, then clubs, and finally spades. Within each suit, the cards should be ordered from lowest rank (Ace) to highest rank (King).
 
-    def sprint_dir(self, dir):
-        if dir == 1:  # right
-            move_func = self.move_right
-        elif dir == 2:  # up
-            move_func = self.move_up
-        elif dir == 3:  # left
-            move_func = self.move_left
-        elif dir == 4:  # down
-            move_func = self.move_down
+    Complete the shuffle_deck(self) method:
+        Use the random.shuffle() method (available from the random package) to shuffle the cards in the deck.
+    Complete the deal_card(self) method:
+        .pop() the first card off the top of the deck (top of the deck is the end of the list) and return it. If there are no cards left in the deck the method should instead return None.
 
-        if self.__stamina > 0:
-            self.__use_sprint_stamina()
-            move_func()
-            move_func()
-        else:
-            self.__raise_if_cannot_sprint()
 
-    # don't touch below this line
-
-    def move_right(self):
-        self.__pos_x += self.__speed
-
-    def move_left(self):
-        self.__pos_x -= self.__speed
-
-    def move_up(self):
-        self.__pos_y += self.__speed
-
-    def move_down(self):
-        self.__pos_y -= self.__speed
-
-    def get_position(self):
-        return self.__pos_x, self.__pos_y
-
-    def __init__(self, pos_x, pos_y, speed, stamina):
-        self.__pos_x = pos_x
-        self.__pos_y = pos_y
-        self.__speed = speed
-        self.__stamina = stamina
-```
