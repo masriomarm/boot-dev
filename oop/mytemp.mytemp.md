@@ -1,3 +1,66 @@
+## `CH6-L3`
+
+To determine if two rectangles overlap, you can check if they are separate in either the x or y dimension. If they aren't separate in either dimension, they must overlap.
+
+A common way to represent a rectangle is by the coordinates of its bottom-left and top-right corners. Let's say we have two rectangles, `rect1` and `rect2`, defined as follows:
+
+* `rect1`: `(x1, y1, x2, y2)` where `(x1, y1)` is the bottom-left corner and `(x2, y2)` is the top-right corner.
+* `rect2`: `(x3, y3, x4, y4)` where `(x3, y3)` is the bottom-left corner and `(x4, y4)` is the top-right corner.
+
+The two rectangles do **not** overlap if one of the following four conditions is true:
+
+1.  `rect1` is entirely to the right of `rect2`. (`x1 >= x4`)
+2.  `rect2` is entirely to the right of `rect1`. (`x3 >= x2`)
+3.  `rect1` is entirely above `rect2`. (`y1 >= y4`)
+4.  `rect2` is entirely above `rect1`. (`y3 >= y2`)
+
+If none of these conditions are met, the rectangles overlap.
+
+Here is a Python function that implements this logic:
+
+```python
+def do_rectangles_overlap(rect1, rect2):
+  """
+  Checks if two rectangles overlap.
+
+  Args:
+    rect1: A tuple representing the first rectangle (x1, y1, x2, y2).
+    rect2: A tuple representing the second rectangle (x3, y3, x4, y4).
+
+  Returns:
+    True if the rectangles overlap, False otherwise.
+  """
+  # Unpack rectangle coordinates for clarity
+  x1, y1, x2, y2 = rect1
+  x3, y3, x4, y4 = rect2
+
+  # Check for non-overlapping conditions
+  if x1 >= x4 or x3 >= x2:
+    return False
+  if y1 >= y4 or y3 >= y2:
+    return False
+
+  return True
+
+# Example Usage:
+# Overlapping rectangles
+rectangle1 = (0, 0, 5, 5)
+rectangle2 = (3, 3, 8, 8)
+print(f"Rectangles {rectangle1} and {rectangle2} overlap: {do_rectangles_overlap(rectangle1, rectangle2)}")
+
+# Non-overlapping rectangles
+rectangle3 = (0, 0, 2, 2)
+rectangle4 = (3, 3, 5, 5)
+print(f"Rectangles {rectangle3} and {rectangle4} overlap: {do_rectangles_overlap(rectangle3, rectangle4)}")
+
+# Rectangles that touch at the edges (not considered overlapping by this logic)
+rectangle5 = (0, 0, 2, 2)
+rectangle6 = (2, 0, 4, 2)
+print(f"Rectangles {rectangle5} and {rectangle6} overlap: {do_rectangles_overlap(rectangle5, rectangle6)}")
+```
+
+This code defines a function `do_rectangles_overlap` that takes two tuples, each representing a rectangle. It first unpacks the coordinates for better readability. Then, it checks the four conditions for non-overlap. If any of these conditions are true, it immediately returns `False`. If all checks fail, it means the rectangles must overlap, and the function returns `True`. The examples demonstrate how to use the function with both overlapping and non-overlapping rectangles.
+
 ## `CH5-L15`
 
 Inheritance Practice
