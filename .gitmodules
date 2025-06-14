@@ -4,3 +4,6 @@
 [submodule "course-git/webflyx"]
 	path = course-git/webflyx
 	url = https://github.com/masriomarm/webflyx.git
+[submodule "project-asteroids"]
+	path = project-asteroids
+	url = https://github.com/masriomarm/asteroids
