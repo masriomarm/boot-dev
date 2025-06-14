@@ -1,5 +1,5 @@
 [submodule "bookbot"]
-	path = bookbot
+	path = project-bookbot
 	url = https://github.com/masriomarm/bookbot.git
 [submodule "course-git/webflyx"]
 	path = course-git/webflyx
