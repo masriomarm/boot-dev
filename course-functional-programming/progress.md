@@ -1,3 +1,33 @@
+# `CH3-L6`
+
+Pass by Reference Impurity
+
+Because certain types in Python are passed by reference, we can mutate values that we didn't intend to. This is a form of function impurity.
+
+Remember, a pure function should have no side effects. It shouldn't modify anything outside of its scope, including its inputs. It should return new copies of inputs instead of changing them.
+Pure Function
+
+``` py
+def remove_format(default_formats, old_format):
+    new_formats = default_formats.copy()
+    new_formats[old_format] = False
+    return new_formats
+```
+
+Impure Function
+
+``` py
+def remove_format(default_formats, old_format):
+    default_formats[old_format] = False
+    return default_formats
+```
+
+Why Do We Care?
+
+One of the biggest differences between good and great developers is how often they incorporate pure functions into their code. Pure functions are easier to read, easier to reason about, easier to test, and easier to combine. Even if you're working in an imperative language like Python, you can (and should) write pure functions whenever reasonable.
+
+There's nothing worse than trying to debug a program where the order of function calls needs to be juuuuust right because they all read and modify the same global variable.
+
 # `CH3-L5`
 
 Reference vs. Value
