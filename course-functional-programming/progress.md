@@ -1,3 +1,30 @@
+# `CH2-L10`
+
+Zip
+
+The zip function takes two iterables (in this case lists), and returns a new iterable where each element is a tuple containing one element from each of the original iterables.
+
+``` py
+a = [1, 2, 3]
+b = [4, 5, 6]
+
+c = list(zip(a, b))
+print(c)
+# [(1, 4), (2, 5), (3, 6)]
+```
+
+Assignment
+
+Complete the pair_document_with_format function. It takes two lists of strings as input:
+
+    doc_names: the names of documents
+    doc_formats: the file formats of the documents
+
+    zip up the lists into a single list of tuples with the names as the first index and the formats as the second index in each tuple.
+    filter the list of tuples to only include tuples where the format is one of the given valid_formats.
+
+Return the result as a list.
+
 # `CH2-L8`
 
 Map, Filter, and Reduce Review
