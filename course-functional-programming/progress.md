@@ -1,3 +1,72 @@
+# `CH2-L7`
+
+Reduce
+
+The built-in functools.reduce() function takes a function and a list of values, and applies the function to each value in the list, accumulating a single result as it goes.
+
+reduce function
+
+``` py
+# import functools from the standard library
+import functools
+
+def add(sum_so_far, x):
+    print(f"sum_so_far: {sum_so_far}, x: {x}")
+    return sum_so_far + x
+
+numbers = [1, 2, 3, 4]
+sum = functools.reduce(add, numbers)
+# sum_so_far: 1, x: 2
+# sum_so_far: 3, x: 3
+# sum_so_far: 6, x: 4
+# 10 doesn't print, it's just the final result
+print(sum)
+# 10
+```
+
+Notice that we are passing the function add without the ().
+
+It means that reduce will take care of the execution and pass the parameters for you.
+
+Think of passing add like handing someone a recipe (the instructions), instead
+of the finished dish (the result of the execution).
+Assignment
+
+Complete the join and the join_first_sentences functions.
+
+    Complete the join function. It's a helper function we'll use in join_first_sentences.
+        It takes two inputs:
+            A doc_so_far accumulator string - similar to the sum_so_far variable in the example above.
+            A sentence string - this is the next string we want to add to the accumulator.
+        Returns the result of concatenating the "doc" and "sentence" strings together, with a period and a space in between. For example:
+
+``` py
+doc = "This is the first sentence"
+sentence = "This is the second sentence"
+print(join(doc, sentence))
+# This is the first sentence. This is the second sentence
+```
+
+    Complete the join_first_sentences function.
+        It accepts two arguments:
+            A list of sentence strings
+            An integer n
+        If n is zero, just return an empty string.
+        Use functools.reduce() with your join function to combine the sliced sentences into a single string, adding a final period without a trailing space.
+
+Use list slicing to get the first n sentences.
+
+Here's an example of the expected behavior:
+
+``` py
+joined = join_first_sentences(
+    ["This is the first sentence", "This is the second sentence", "This is the third sentence"],
+    2
+)
+print(joined)
+# This is the first sentence. This is the second sentence.
+```
+
 # `CH2-L6`
 
 Filter
