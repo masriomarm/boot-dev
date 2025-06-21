@@ -1,3 +1,28 @@
+# `CH8-L3`
+
+Args and Kwargs Practice
+
+Doc2Doc should be extensible to allow for third-party plugins. These plugins will be configurable.
+Assignment
+
+Complete the configure_plugin_decorator function. It decorates a func that takes keyword arguments **kwargs, but the wrapper function it returns takes positional arguments *args. The arguments passed to the wrapper will be a series of tuples, each a key/value pair.
+
+    Create a wrapper function that takes positional arguments *args:
+        Within the wrapper function, convert the args into a dictionary with the dict function.
+        Return the result of passing this dictionary into func as keyword arguments unpacked with the ** operator.
+    Return the wrapper function.
+
+``` py
+plugin_config = configure_backups(("path", "~/duplicates"), ("prefix", "duplicate_"), ("extension", ".rtf"))
+
+# plugin_config:
+# {
+#   "path": "~/duplicates",
+#   "prefix": "duplicate_",
+#   "extension": ".rtf",
+# }
+```
+
 # `CH8-L2`
 
 Args and Kwargs
