@@ -1,3 +1,68 @@
+# `CH5-L1`
+
+Polynomial vs. Exponential
+
+Broadly speaking, algorithms can be classified into two categories:
+
+    "Polynomial time"
+    "Exponential time"
+
+Polynomial Time Complexities:
+
+    O(1) (Constant time)
+
+    O(n) (Linear time)
+
+    O(n⋅logn) (Log-linear or linearithmic time)
+
+    O(n2) (Quadratic time)
+
+    O(n3) (Cubic time)
+
+    O(n4) (Quartic time)
+
+    ... (and so on, for higher polynomial powers)
+
+Exponential Time Complexities:
+
+    O(2n) (Exponential time)
+
+    O(3n) (Exponential time)
+
+    ... (Ellipsis indicating other exponential bases)
+
+    O(nn) (Super-exponential time)
+
+    O(n!) (Factorial time)
+
+Technically O(n!) is "factorial" time, but let's lump them together for simplicity
+
+An algorithm runs in "Polynomial time" if its runtime does not grow faster than n^k, where k is any constant (e.g. n^2, n^3, etc) and n is the size of the input.
+
+To put it simply, polynomial time algorithms can be useful, but exponential time algorithms are almost always too slow to be practical (unless you're trying to force someone to be slow, like in the case of cryptography and security). Even when n is as low as 20, 2^n is already over a million!
+``` py
+n 	n^2 	2^n
+2 	4 	4
+3 	9 	8
+4 	16 	16
+5 	25 	32
+6 	36 	64
+7 	49 	128
+8 	64 	256
+9 	81 	512
+10 	100 	1024
+11 	121 	2048
+12 	144 	4096
+13 	169 	8192
+14 	196 	16384
+15 	225 	32768
+16 	256 	65536
+17 	289 	131072
+18 	324 	262144
+19 	361 	524288
+20 	400 	1048576
+```
+
 # `CH4-L22`
 
 Selection Sort
