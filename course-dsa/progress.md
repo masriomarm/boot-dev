@@ -1,3 +1,14 @@
+# `CH5-L2`
+
+Polynomial Time = P
+
+Back in the 1970s, some computer scientists wanted to come up with a good, descriptive name for the set of polynomial time algorithms. After much deliberation, they settled on the letter P (naming things is hard).
+
+The hand-wavy takeaway is that:
+
+    Problems that fall into class P are practical to solve on computers.
+    Problems that don't fall into P are hard, slow, and impractical.
+
 # `CH5-L1`
 
 Polynomial vs. Exponential
