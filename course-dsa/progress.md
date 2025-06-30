@@ -1,3 +1,51 @@
+# `CH5-L4`
+
+Order 2^N - Exponential
+
+O(2^n) is the first Big O class that we've dealt with that falls into the scary exponential category of algorithms.
+
+Algorithms that grow at an exponential rate become impossible to compute after so few iterations that they are almost worthless in practicality.
+Assignment
+
+At LockedIn, we need to be able to compute the power set of a set of influencers. It has something to do with targeting segments of an audience with ads. I don't know, I just work here.
+
+A power set consists of all possible combinations of elements in a given collection. For example, the power set of {1, 2, 3} is:
+
+``` py
+{
+  {},
+  {1},
+  {2},
+  {3},
+  {1, 2},
+  {1, 3},
+  {2, 3},
+  {1, 2, 3},
+}
+```
+
+We'll work with Python lists instead of sets for simplicity.
+
+    An empty set will just be an empty list: [].
+
+Complete the power_set function using the following algorithm:
+
+    If the input list is empty, return a list containing an empty list. (The power set of an empty collection contains just the empty set)
+    Otherwise, create a list named all_subsets that initially contains an empty list. This will hold the final collection of subsets.
+    For each element in the input list:
+        Create a new empty list named subsets_with_element. This will hold the new subsets that include the current element.
+        Iterate over each subset in your main collection (all_subsets):
+            Create a new subset by adding the current element to the existing subset.
+            Append this new subset to the subsets_with_element.
+        Extend all_subsets with your newly created subsets_with_element.
+    Return all_subsets.
+
+Observe!
+
+Notice how the power_set() output gets exponentially larger with each iteration because its complexity class is O(2^n).
+
+If we could calculate one subset per millisecond, completing the power_set() of just 25 items would take approximately 9 hours, and that's not accounting for the massive amounts of memory we would need. 40 items would take over 34 years!
+
 # `CH5-L3`
 
 Reduction to P
