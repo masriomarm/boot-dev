@@ -1,3 +1,23 @@
+# `CH10-L15`
+
+Height
+
+Our DevOps team has been concerned with the hardware required to run the software using our BST. In an effort to diagnose the issue, they've asked us to write a method that returns the height of the tree. For example, this tree:
+
+    > Elrond#3
+> Elian#2
+    > Astram#1
+
+Has a height of 2 because the longest path from the root node to a leaf node is 2 nodes long.
+Assignment
+
+Complete the height method. It returns the height of the tree rooted at the current node.
+
+    If the node's value is None, return 0.
+    Recursively calculate the height of the left subtree.
+    Recursively calculate the height of the right subtree.
+    Use the max() function to return the maximum of the left and right subtree heights plus 1.
+
 # `CH10-L14`
 
 Node Exists
