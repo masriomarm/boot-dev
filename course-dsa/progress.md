@@ -1,3 +1,19 @@
+# `CH11-L4`
+
+Rules
+
+In addition to all the rules of a Binary Search Tree, a red-black tree must follow some additional ones:
+
+    Each node is either red or black
+    The root is black. This rule is sometimes omitted. Since the root can always be changed from red to black, but not necessarily vice versa, this rule has little effect on analysis.
+    All Nil leaf nodes are black.
+    If a node is red, then both its children are black.
+    All paths from a single node go through the same number of black nodes to reach any of its descendant NIL nodes.
+
+Perfectly Balanced?
+
+The re-balancing of a red-black tree does not result in a perfectly balanced tree. However, its insertion and deletion operations, along with the tree rearrangement and recoloring, are always performed in O(log(n)) time.
+
 # `CH11-L3`
 
 Red-Black Tree
