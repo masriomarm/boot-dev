@@ -1,3 +1,65 @@
+# `CH11-L7`
+
+Fix Insert
+
+Rotations are only useful if we can use them. When new nodes are inserted into the tree, they can break the red-black properties. We'll fix that by rotating the tree as new nodes are inserted, ensuring the tree remains balanced.
+
+When we're done here, we will have a fully functional (albeit insert-only) red-black tree. As you can see if you look at the bottom of the test suite, we'll be inserting numbers into our tree in order. A normal binary tree would break down into a single unruly branch:
+
+                  > 7
+               > 6
+            > 5
+         > 4
+      > 3
+   > 2
+> 1
+
+But our red-black tree will remain balanced:
+
+      > 7
+   > 6
+      > 5
+> 4
+      > 3
+   > 2
+      > 1
+
+Assignment
+
+In our implementation, we'll perform a "normal" insert, and then call a fix_insert method that will recolor and rotate the tree as necessary. This will ensure that the red-black properties are maintained.
+
+1. [x] Complete the insert method to call our balancing method after inserting a new node.
+2. [ ] Complete the fix_insert method that maintains red-black tree properties:
+    3. [ ] While the current node is not the root and has a red parent:
+        4. [x] Identify the "parent", "grandparent", and "uncle" nodes of the newly inserted node
+        5. [x] If the parent is a right child of the grandparent:
+            6. [x] If the uncle is red:
+                7. [x] Recolor the uncle and parent to black
+                8. [x] Recolor the grandparent to red
+                9. [x] Move up the tree by making the current node the grandparent
+            10. [x] If the uncle is black:
+                11. [x] If the current node is the left child of the parent:
+                    12. [x] Move up the tree by making the current node the parent
+                    13. [x] Rotate right around the current node
+                    14. [x] Set the parent to be the current node's parent
+                15. [x] Recolor the parent to black
+                16. [x] Recolor the grandparent to red
+                17. [x] Rotate left around the grandparent
+        18. [x] If the parent is a left child of the grandparent:
+            19. [x] If the uncle is red:
+                20. [x] Recolor the uncle and parent to black
+                21. [x] Recolor the grandparent to red
+                22. [x] Move up the tree by making the current node the grandparent
+            23. [x] If the uncle is black:
+                24. [x] If the current node is the right child of the parent:
+                    25. [x] Move up the tree by making the current node the parent
+                    26. [x] Rotate left around the current node
+                    27. [x] Set the parent to be the current node's parent
+                28. [x] Recolor the parent to black
+                29. [x] Recolor the grandparent to red
+                30. [x] Rotate right around the grandparent
+    31. [x] Recolor the root to black
+
 # `CH11-L6`
 
 Rotation
