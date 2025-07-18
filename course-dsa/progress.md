@@ -1,3 +1,34 @@
+# `CH12-L7`
+
+Hash Map Review
+
+Hashmaps are awesome. They are simple to use and have an average computational cost of O(1) for lookup, insertion, and deletion operations.
+
+In Python, that means dictionaries. In Go, it means maps. In JavaScript, it means object literals. The point is, if you need an in-memory key-value store, hashmaps are awesome, and every language tends to have a built-in implementation.
+Properties of a Good Hash Map
+
+1. Fast Lookups: Hashmaps have an average time complexity of O(1) for lookups, insertions, and deletions.
+2. Unordered: Hashmaps (typically) do not guarantee any particular order of keys.
+3. No Ranging: While hashmaps are great for lookups, they don't provide the ability to look into a range of keys (e.g. the largest ten keys). That's one reason production databases like Postgres use binary trees for indexing.
+4. Collision Resistant: Hashmaps are built on top of arrays and use a hash function to convert a key into an index. Production-ready implementations (like Python dictionaries) handle hash collisions and make them a non-issue in practice.
+5. Hashable Keys: Keys must be hashable. This means they must be immutable and have a consistent hash value. For example, in Python, a tuple can be a key, but a list cannot.
+6. Efficient Resizing: When a hashmap's capacity is exceeded, it dynamically resizes (usually by doubling in size) and rehashes the elements. A good hashmap manages this resizing efficiently, minimizing performance hits.
+7. Uniform Distribution: A good hash function ensures keys are distributed evenly across the hashmap's underlying array, minimizing the number of collisions and optimizing lookup speed.
+
+Our toy hashmap:
+
+``` py
+def key_to_index(self, key):
+    sum = 0
+    for c in key:
+        sum += ord(c)
+    return sum % len(self.hashmap)
+```
+Has a few big problems, but at least it's valuable for understanding the concepts. Some of its big problems are:
+
+    It doesn't resize when it gets too full, and doesn't handle collisions
+    Its hash function is simplistic and doesn't distribute keys evenly
+
 # `CH12-L6`
 
 Get
