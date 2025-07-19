@@ -1,3 +1,43 @@
+# `CH13-L2`
+
+Exists
+
+In a trie, "hello", "help" and "hi" would be represented as:
+
+``` py
+{
+	"h": {
+		"e": {
+			"l": {
+				"l": {
+					"o": {
+						"*": True
+					}
+				},
+				"p": {
+					"*": True
+				}
+			}
+		},
+		"i": {
+			"*": True
+		}
+	}
+}
+```
+
+Assignment
+
+We want to be able to see what words have been added to the trie.
+
+Complete the exists method. It takes a word as input, and should return True if the word exists in the trie, and False if it doesn't.
+
+    Starting with the root of the trie, assign the current dictionary to a variable.
+    Loop over the letters in the word.
+        If the current letter is not in the current dictionary, return False.
+        Update current to point to the dictionary at the letter key.
+    Once you get to the last letter, return True if end_symbol is in the current dictionary, and False if it isn't.
+
 # `CH13-L1`
 
 Tries
