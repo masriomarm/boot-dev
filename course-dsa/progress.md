@@ -1,3 +1,23 @@
+# `CH13-L6`
+
+Find Matches
+
+Tries are super efficient when it comes to finding substrings in a large document of text. For LockedIn, we want to be able to find all of the instances of bad words in chat messages and filter them out.
+
+If we just split on whitespace and matched against a dictionary, we would miss substrings. For example, if we had the word "darn" in our dictionary, we would allow the word "darnit" to slip through undetected. That's why we'll use a trie.
+Assignment
+
+Complete the find_matches method. It takes an entire document string as input and returns a set() of all the words from the trie that occur in the document.
+
+    Create a new set() to store the matches.
+    Loop over all the indexes of the characters in the document (this value marks the start of the substring).
+        Keep track of your current level in the trie (a dictionary) starting at the root.
+        Use another nested loop to iterate over all the indexes of characters in the document, but start at the current index of the outer loop. (this value marks the potential end of the substring)
+            If the inner character is not in the current level, break out of the inner loop, there are no matches here.
+            Otherwise, move to the next level in the trie (based on the inner character).
+            If the inner character's level contains the end symbol, add the substring to the matches set. You can calculate the full substring by slicing the document using the indexes of the outer and inner loops.
+    Return the set of matches.
+
 # `CH13-L5`
 
 Words With Prefix
