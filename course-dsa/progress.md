@@ -1,3 +1,51 @@
+# `CH13-L5`
+
+Words With Prefix
+
+In a trie, "hello", "help" and "hi" would be represented as:
+
+``` py
+{
+	"h": {
+		"e": {
+			"l": {
+				"l": {
+					"o": {
+						"*": True
+					}
+				},
+				"p": {
+					"*": True
+				}
+			}
+		},
+		"i": {
+			"*": True
+		}
+	}
+}
+```
+
+Assignment
+
+Complete the `search_level` function. This recursive function collects all complete words starting from the current trie level. It takes the current dictionary level, the accumulated prefix so far, and the collection of words found.
+
+    Check for complete words:
+        If the current level contains an end marker, add the current prefix to the words collection.
+    Process each character in the current level in sorted order. For each character (except end markers):
+        Extend the prefix with the current character (e.g., current_prefix + character, rather than modifying the prefix in place).
+        Recursively search the child level with the extended prefix.
+    Return all words found.
+
+Complete the words_with_prefix function. This finds all words in the trie that begin with a given prefix.
+
+    Create an empty list to store matching words.
+    Keep track of the current trie level, starting at the root.
+    Iterate through each character in the prefix:
+        If the character doesn't exist in the current level, return an empty list: no words start with this prefix.
+        Move to the child level corresponding to the current character.
+    By now, the current level should correspond to the last character in the prefix. Use the search_level function to find all words starting from this level and return them.
+
 # `CH13-L3`
 
 Prefix Matching
