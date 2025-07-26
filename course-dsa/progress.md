@@ -1,3 +1,19 @@
+# `CH15-L2`
+
+Complete Graph
+
+A complete graph is a graph where every pair of vertices is connected by an edge.
+![Alt text](https://storage.googleapis.com/qvault-webapp-dynamic-assets/course_assets/b2V8yeI-568x400.png)
+
+Vertices 	Edges
+2 	1
+3 	3
+4 	6
+5 	10
+... 	...
+
+The formula for the number of edges in a complete graph is n(n - 1)/2, where n is the number of vertices.
+
 # `CH15-L1`
 
 Breadth First Search (BFS)
