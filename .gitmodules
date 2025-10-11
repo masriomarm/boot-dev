@@ -10,3 +10,6 @@
 [submodule "project-ai-agent"]
 	path = project-ai-agent
 	url = https://github.com/masriomarm/toy-ai-agent
+[submodule "project-static-site-generator"]
+	path = project-static-site-generator
+	url = git@github.com:masriomarm/static-site-generator.git
