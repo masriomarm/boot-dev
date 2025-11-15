@@ -291,15 +291,15 @@ Complete the replacer function.
 
 # `CH8-L5`
 
-lru_cache
+`lru_cache`
 
-lru_cache from the functools module is an example of a decorator and an example of memoization.
+`lru_cache` from the `functools` module is an example of a decorator and an example of memoization.
 
-lru_cache memoizes the inputs and outputs of the decorated function in a size-restricted dictionary. It speeds up repeated calls to a slow function with the same inputs. For instance, if the function reads from disc, makes network requests, or requires a lot of computation AND it is used repeatedly with the same inputs.
+`lru_cache` memoizes the inputs and outputs of the decorated function in a size-restricted dictionary. It speeds up repeated calls to a slow function with the same inputs. For instance, if the function reads from disc, makes network requests, or requires a lot of computation AND it is used repeatedly with the same inputs.
 
-Here's an example from the Python documentation that perfectly illustrates how and why to use the lru_cache decorator:
+Here's an example from the Python documentation that perfectly illustrates how and why to use the `lru_cache` decorator:
 
-from functools import lru_cache
+from `functools` import `lru_cache`
 
 ``` py
 @lru_cache()
@@ -317,10 +317,10 @@ factorial_r(12) # makes two new recursive calls, the other 11 are cached
 # 479001600
 ```
 
-Since the factorial function is recursive and the inputs are sequential numbers, it's called repeatedly with the same inputs. Without the cache, the function would be called 30 times. With lru_cache, the function is only called 13 times. While you don't often need to compute factorials, this example ties together how to use a decorator and memoization and recursion.
+Since the factorial function is recursive and the inputs are sequential numbers, it's called repeatedly with the same inputs. Without the cache, the function would be called 30 times. With `lru_cache`, the function is only called 13 times. While you don't often need to compute factorials, this example ties together how to use a decorator and memoization and recursion.
 Assignment
 
-The creator of Doc2Doc is a huge fan of palindromes for some nerdy reason. Add a feature to check if a word is a palindrome.
+The creator of `Doc2Doc` is a huge fan of palindromes for some nerdy reason. Add a feature to check if a word is a palindrome.
 
     Import the lru_cache function from the functools module and use it to decorate the incomplete is_palindrome function.
     Complete the is_palindrome function. It takes as input a word string and returns True if the word is a palindrome (such as "racecar"), or False otherwise.
@@ -1536,7 +1536,7 @@ add_to_y(3)
 ```
 
 The global keyword just tells Python to allow modification of the outer-scoped y variable.
-print()
+`print()`
 
 Even the print() function (technically) has an impure side effect! It doesn't return anything, but it does print text to the console, which is a form of i/o.
 Assignment
@@ -2164,7 +2164,7 @@ It's Math
 
 Functional programming tends to be popular amongst developers with a strong mathematical background. After all, a math equation isn't procedural: it's declarative. Take the following math equation:
 
-avg = Σx/N
+`avg = Σx/N`
 
 To put this calculation in plain English:
 
@@ -2175,16 +2175,20 @@ To put this calculation in plain English:
 
 So, the equation really just says that avg is the average of all the numbers in collection "x". This math equation is a declarative way of writing "calculate the average of a list of numbers". Here's some imperative Python code that does the same thing:
 
+``` python
 def get_average(nums):
     total = 0
     for num in nums:
         total += num
     return total / len(nums)
+```
 
 However, with functional programming, we would write code that's a bit more declarative:
 
+``` python
 def get_average(nums):
     return sum(nums) / len(nums)
+```
 
 Here we're not keeping track of state (the total variable in the first example is "stateful"). We're simply composing functions together to get the result we want.
 Assignment
@@ -2195,8 +2199,10 @@ Complete the get_median_font_size function. Given a list of numbers representing
 
 For example:
 
+``` python
 [1, 2, 3] => 2
 [10, 8, 7, 5] => 7
+```
 
 Notice the second list is out of order. Sort the list so that it is in ascending order, then find the middle index, and return the middle number. If there is an even amount of numbers, return the smaller of the two middle numbers (I know it's not a true median, but good for our purposes). If the list is empty, just return None.
 
