@@ -13,3 +13,9 @@
 [submodule "project-static-site-generator"]
 	path = project-static-site-generator
 	url = git@github.com:masriomarm/static-site-generator.git
+[submodule "course-git-2/megacorp"]
+	path = course-git-2/megacorp
+	url = git@github.com:masriomarm/megacorp.git
+[submodule "course-learn-http-servers-in-go/bootdev-chirpy"]
+	path = course-learn-http-servers-in-go/bootdev-chirpy
+	url = git@github.com:masriomarm/bootdev-chirpy.git
