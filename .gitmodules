@@ -19,3 +19,18 @@
 [submodule "course-learn-http-servers-in-go/bootdev-chirpy"]
 	path = course-learn-http-servers-in-go/bootdev-chirpy
 	url = git@github.com:masriomarm/bootdev-chirpy.git
+[submodule "course-file-servers-cdn/learn-file-storage-s3-golang-starter"]
+	path = course-file-servers-cdn/learn-file-storage-s3-golang-starter
+	url = git@github.com:masriomarm/learn-file-storage-s3-golang-starter.git
+[submodule "course-learn-go"]
+	path = course-learn-go
+	url = git@github.com:masriomarm/course-learn-go.git
+[submodule "course-learn-http-clients-in-go"]
+	path = course-learn-http-clients-in-go
+	url = git@github.com:masriomarm/course-learn-http-clients-in-go.git
+[submodule "course-learn-http-servers-in-go"]
+	path = course-learn-http-servers-in-go
+	url = git@github.com:masriomarm/course-learn-http-servers-in-go.git
+[submodule "course-memory-manegment"]
+	path = course-memory-manegment
+	url = git@github.com:masriomarm/course-memory-manegment.git
