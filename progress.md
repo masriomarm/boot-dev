@@ -11,15 +11,15 @@
 7. [x] Learn Functional Programming in Python
 8. [x] Guided Project - Build a Static Site Generator in Python
 9. [x] Learn Data Structures and Algorithms in Python
-10. [ ] Guided Project - Build a Static Site Generator in Python
-11. [ ] Learn Memory Management in C
+10. [x] Guided Project - Build a Static Site Generator in Python
+11. [x] Learn Memory Management in C
 12. [ ] Portfolio Project - First Personal Project
-13. [ ] Learn Go
-14. [ ] Learn HTTP Clients in Go
+13. [x] Learn `Go`
+14. [x] Learn HTTP Clients in Go
 15. [ ] Guided Project - Build a `Pokedex` in Go
-16. [ ] Learn SQL
+16. [x] Learn SQL
 17. [ ] Guided Project - Build a Blog Aggregator in Go
-18. [ ] Learn HTTP Servers in Go
+18. [x] Learn HTTP Servers in Go
 19. [ ] Learn File Servers and `CDNs` with `S3` and `CloudFront`
 20. [ ] Learn Docker
 21. [ ] Learn `CI/CD` with GitHub Actions, Docker and Go
